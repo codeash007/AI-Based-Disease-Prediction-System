@@ -1,4 +1,5 @@
 # 🩺 AI-Based Disease Prediction System
+> **Live Demo:** [AI-Based Disease Prediction System](https://ai-based-disease-prediction-system-fdtugvptn4hjw79mvobunv.streamlit.app/)
 
 ## 📌 Project Description
 
