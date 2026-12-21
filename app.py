@@ -29,8 +29,8 @@ MODEL_PATHS = [
 
 HISTORY_FILE = BASE_DIR / "data" / "prediction_history.csv"
 
-AUTHOR_NAME = "Ashish Kumar Dubey"
-AUTHOR_EMAIL = "ashishdubey766488@gmail.com"
+AUTHOR_NAME = "Ashish Dubey"
+AUTHOR_EMAIL = "ashishdubey766488@gmial.com"
 
 # =========================================================
 # 3. CUSTOM CSS - UNCLIPPED BUTTONS, TITLE BADGE & BG
@@ -328,10 +328,58 @@ html, body, [class*="css"] {
     text-decoration: none;
     font-weight: 600;
 }
+
+
+/* Light theme readability fixes */
+:root {
+    color-scheme: light;
+}
+
+.stApp, .stApp p, .stApp label, .stApp [data-testid="stMarkdownContainer"] {
+    color: #1e293b;
+}
+
+.stApp input, .stApp textarea, .stApp [data-baseweb="select"] > div,
+.stApp [data-testid="stNumberInput"] input {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+}
+
+.stApp input::placeholder, .stApp textarea::placeholder {
+    color: #64748b !important;
+    opacity: 1 !important;
+}
+
+.stApp [data-baseweb="select"] svg {
+    fill: #334155 !important;
+}
+
+.stApp [data-testid="stAlert"] {
+    color: #1e293b !important;
+}
+
+.watermark {
+    position: fixed;
+    right: 18px;
+    bottom: 12px;
+    z-index: 999999;
+    color: rgba(67, 56, 202, 0.22);
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: lowercase;
+    pointer-events: none;
+    user-select: none;
+}
+
 </style>
 """,
     unsafe_allow_html=True,
 )
+
+# Visible project watermark
+st.markdown('<div class="watermark">ashish</div>', unsafe_allow_html=True)
 
 # =========================================================
 # 4. LOAD TRAINED MODEL

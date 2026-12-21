@@ -199,17 +199,9 @@ This project is developed for educational and demonstration purposes only. It us
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Project Owner
 
-**Author:** Ashish Kumar Dubey
+**Name:** Ashish Dubey  
+**Contact:** [ashishdubey766488@gmial.com](mailto:ashishdubey766488@gmial.com)
 
-**Email:** ashishdubey766488@gmail.com 
-
-**Project Name:** AI-Based Disease Prediction System
-
-**Domain:** Machine Learning / Artificial Intelligence
-
-**Programming Language:** Python
-
-**Application Framework:** Streamlit
-
+> This project is intended for educational and demonstration purposes. It is not a substitute for professional medical advice, diagnosis, or treatment.
