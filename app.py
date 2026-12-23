@@ -30,7 +30,7 @@ MODEL_PATHS = [
 HISTORY_FILE = BASE_DIR / "data" / "prediction_history.csv"
 
 AUTHOR_NAME = "Ashish Dubey"
-AUTHOR_EMAIL = "ashishdubey766488@gmial.com"
+AUTHOR_EMAIL = "ashishdubey766488@gmail.com"
 
 # =========================================================
 # 3. CUSTOM CSS - UNCLIPPED BUTTONS, TITLE BADGE & BG
