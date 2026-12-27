@@ -102,7 +102,7 @@ AI-Based Disease Prediction System/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/codeash007/Machine-Learning-Projects.git
+git clone https://github.com/codeash007/AI-Based-Disease-Prediction-System.git
 ```
 
 Or download and extract the project folder.
@@ -110,7 +110,7 @@ Or download and extract the project folder.
 ### Step 2: Open the Project Folder
 
 ```bash
-cd Machine-Learning-Projects/AI-Based\ Disease\ Prediction\ System
+cd AI-Based-Disease-Prediction-System
 ```
 
 ### Step 3: Create a Virtual Environment (Optional)
@@ -203,6 +203,6 @@ This project is developed for educational and demonstration purposes only. It us
 ## 👨‍💻 Project Owner
 
 **Name:** Ashish Dubey  
-**Contact:** [ashishdubey766488@gmial.com](mailto:ashishdubey766488@gmial.com)
+**Contact:** [ashishdubey76488@gmail.com](mailto:ashishdubey76488@gmail.com)
 
 > This project is intended for educational and demonstration purposes. It is not a substitute for professional medical advice, diagnosis, or treatment.
